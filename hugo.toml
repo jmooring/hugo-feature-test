@@ -1,0 +1,25 @@
+baseURL       = 'https://example.org/'
+locale        = 'en-US'
+title         = 'Hugo Feature Test'
+
+enableGitInfo = true
+
+[caches]
+  _merge = 'deep'
+
+[cascade]
+  _merge = 'deep'
+
+[markup]
+  _merge = 'deep'
+
+[[module.imports]]
+  path = 'github.com/jmooring/hugo-module-feature-test'
+
+[[module.imports]]
+  path = 'hugo-theme-example'
+
+[security]
+  allowContent = ['.*']
+  [security.exec]
+    allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$', '^babel$', '^asciidoctor$', '^pandoc$', '^rst2html$']
